@@ -1,0 +1,7 @@
+{
+  "_comment": "TEMPLATE ONLY - Perplexity connects from its cloud; needs your own authenticated HTTPS MCP proxy. Never put the bridge token here.",
+  "name": "Logic Studio Bridge",
+  "mcp_server_url": "https://YOUR-PROXY.example.com/mcp",
+  "transport": "Streamable HTTP",
+  "authentication": "OAuth or API Key (entered in Perplexity UI, not committed)"
+}

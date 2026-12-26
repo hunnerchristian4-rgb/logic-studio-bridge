@@ -1,0 +1,7 @@
+# ChatGPT desktop app shares Codex MCP config (~/.codex/config.toml).
+# Same entry as codex.toml - add it once, it appears in both.
+# Or in-app: Settings -> MCP servers -> Add server -> STDIO,
+# command python3, args /path/to/logic-studio-bridge/bridge.py client, Save, Restart.
+[mcp_servers.logic-studio-bridge]
+command = "python3"
+args = ["/path/to/logic-studio-bridge/bridge.py", "client"]

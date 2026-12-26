@@ -1,0 +1,9 @@
+{
+  "_comment": "TEMPLATE ONLY - ChatGPT cloud cannot run local stdio. Fill in your own authenticated HTTPS MCP proxy endpoint OR Secure MCP Tunnel id. Never put the bridge token here.",
+  "name": "Logic Studio Bridge",
+  "connection": {
+    "server_url": "https://YOUR-PROXY.example.com/mcp",
+    "or_tunnel_id": "YOUR_TUNNEL_ID"
+  },
+  "authentication": "OAuth"
+}

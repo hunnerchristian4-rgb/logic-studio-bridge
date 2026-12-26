@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "logic-studio-bridge": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "/path/to/logic-studio-bridge/bridge.py",
+        "client"
+      ]
+    }
+  }
+}

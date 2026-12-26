@@ -1,0 +1,6 @@
+# Merge into ~/.codex/config.toml  (shared by Codex CLI, Codex IDE extension,
+# and the ChatGPT desktop app on the same Mac). Project scope: .codex/config.toml
+# in a trusted project. Replace /path/to with the real absolute path.
+[mcp_servers.logic-studio-bridge]
+command = "python3"
+args = ["/path/to/logic-studio-bridge/bridge.py", "client"]
